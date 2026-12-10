@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>VV Riepas paraugs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1117);--ink:light-dark(#111418,#eef1f5);--mute:light-dark(#4a525c,#a9b2bd);--blue:light-dark(#0a4fb0,#0b3f8a);--blue2:light-dark(#e8f0fb,#132238);--acc:#ff6b1a;--line:light-dark(#d9dee5,#2a3340);--card:light-dark(#f5f7fa,#161d27);--tyre:#16181b;--tread:#25282c}
+*{box-sizing:border-box;min-width:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:-.01em;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.demo{background:var(--acc);color:#111;font-size:14px;font-weight:600;text-align:center;padding:8px max(5vw,16px);padding-top:calc(env(safe-area-inset-top,0px) + 8px)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;padding-block:12px;flex-wrap:wrap}
+.logo{font-family:"Barlow Condensed";font-weight:800;font-size:26px;display:flex;align-items:center;gap:8px;text-decoration:none}
+.logo i{display:inline-block;width:26px;height:26px;border-radius:50%;border:6px solid var(--ink);box-shadow:inset 0 0 0 3px var(--acc)}
+.links{display:flex;gap:18px;font-weight:600;font-size:15px;margin-left:auto;flex-wrap:wrap}
+.links a{text-decoration:none}.links a:hover{color:var(--acc)}
+.lang{display:flex;border:1.5px solid var(--ink);border-radius:6px;overflow:hidden}
+.lang button{font:600 14px Barlow;background:none;color:var(--ink);border:0;padding:6px 10px;cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;min-height:min(78svh,640px)}
+.hero h1{font-size:clamp(44px,6.4vw,84px);font-weight:800;text-transform:none}
+.hero p{font-size:18px;max-width:34em;margin:18px 0 26px;color:#dbe6f7}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;flex-direction:column;justify-content:center;min-height:56px;padding:8px 20px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid #fff}
+.btn b{font-family:"Barlow Condensed";font-size:24px;font-weight:700;white-space:nowrap;line-height:1.1}
+.btn small{font-size:13px;opacity:.9}
+.btn.main{background:var(--acc);border-color:var(--acc);color:#111}
+.btn:hover{transform:translateY(-1px)}
+.addr{margin-top:22px;font-size:15px;color:#dbe6f7}
+.tyrebox{position:relative;align-self:stretch;min-height:380px}
+.tyrebox svg{position:absolute;top:50%;left:0;width:min(640px,125%);transform:translateY(-50%)}
+.spin{transform-origin:300px 300px;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+.sec h2{font-size:clamp(34px,4vw,48px);font-weight:800;margin-bottom:8px}
+.lead{color:var(--mute);max-width:44em;margin:0 0 28px}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.svc h3{font-size:26px;font-weight:700;margin:12px 0 6px}
+.svc p{margin:0;color:var(--mute);font-size:15px}
+.svc svg{width:44px;height:44px}
+.prices{background:var(--blue2)}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:start}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--bg);border-radius:10px;overflow:hidden}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-family:"Barlow Condensed";font-size:18px;font-weight:700;background:var(--ink);color:var(--bg)}
+td.soon{color:var(--mute);font-style:italic}
+.stamp{display:inline-block;border:2px dashed var(--acc);color:var(--acc);font-weight:700;padding:6px 12px;border-radius:6px;margin-bottom:14px}
+.storage{background:var(--blue);color:#fff;border-radius:12px;padding:24px}
+.storage h3{font-size:30px;font-weight:800;margin-bottom:8px}
+.storage p{color:#dbe6f7;margin:0 0 10px}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ph{aspect-ratio:4/3;border:2px dashed var(--line);border-radius:10px;display:grid;place-items:center;text-align:center;color:var(--mute);font-size:14px;padding:10px;background:repeating-linear-gradient(135deg,var(--card) 0 14px,transparent 14px 28px)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+form{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px Barlow;padding:11px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);border-color:transparent}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.submit{font:700 20px "Barlow Condensed";background:var(--acc);color:#111;border:0;border-radius:8px;min-height:50px;cursor:pointer}
+.note{font-size:13px;color:var(--mute);margin:0}
+.ok{background:#e6f6ea;color:#14532d;border-radius:8px;padding:12px;font-weight:600}
+.contact dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 18px;margin:0 0 20px;font-size:17px}
+.contact dt{color:var(--mute)}.contact dd{margin:0;font-weight:600}
+.hours{white-space:nowrap}
+.mapcard{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);text-decoration:none;background:var(--blue2)}
+.mapcard svg{display:block;width:100%;height:auto}
+.mapcard span{display:block;padding:12px 16px;font-weight:600}
+.wm{position:fixed;inset:0;z-index:50;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='260'%3E%3Ctext x='30' y='150' transform='rotate(-24 220 130)' font-family='Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='2' fill='%23808080' fill-opacity='.24'%3EPARAUGS %C2%B7 G. PARIGINS%3C/text%3E%3C/svg%3E")}
+body{-webkit-user-select:none;user-select:none}
+input,select,textarea{-webkit-user-select:text;user-select:text}
+.credit{width:100%;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent);padding-top:12px;font-size:14px;opacity:.85}
+.lock{position:fixed;inset:0;z-index:60;background:rgba(10,20,40,.92);color:#fff;display:grid;place-items:center;text-align:center;padding:24px;font:600 20px Barlow,sans-serif}
+footer{background:var(--ink);color:var(--bg)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:15px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0}.tyrebox{min-height:300px;order:2}.tyrebox svg{left:50%;width:360px;transform:translate(-50%,-50%)}.hero .btns,.hero .addr{order:3}.pgrid,.two{grid-template-columns:minmax(0,1fr)}.links{display:none}.lang{margin-left:auto}}
+@media(max-width:600px){.photos{gap:8px}.row2{grid-template-columns:minmax(0,1fr)}th,td{padding:8px 8px;font-size:14px}}
+</style>
+</head>
+<body>
+<div class="demo" data-t="demo">Mājaslapas paraugs VV Riepas. Šī nav publicēta lapa.</div>
+<header><div class="wrap band nav" style="padding-block:12px">
+  <a class="logo" href="#top"><i></i>VV RIEPAS</a>
+  <nav class="links"><a href="#pakalpojumi" data-t="n1">Pakalpojumi</a><a href="#cenas" data-t="n2">Cenas</a><a href="#pieraksts" data-t="n3">Pieraksts</a><a href="#kontakti" data-t="n4">Kontakti</a></nav>
+  <div class="lang" role="group" aria-label="Valoda"><button id="lv" aria-pressed="true">LV</button><button id="ru" aria-pressed="false">RU</button></div>
+</div></header>
+
+<section class="hero band" id="top"><div class="wrap">
+  <div>
+    <h1 data-t="h1">Riepu serviss Pārdaugavā</h1>
+    <p data-t="hp">Riepu montāža un balansēšana, disku remonts un krāsošana, riepu glabāšana. Raudas ielā 12, Rīgā.</p>
+    <div class="btns">
+      <a class="btn main" href="tel:+37126959666"><small data-t="call">Zvanīt</small><b>26 959 666</b></a>
+      <a class="btn" href="tel:+37120333359"><small data-t="call">Zvanīt</small><b>20 333 359</b></a>
+    </div>
+    <div class="addr"><span data-t="hrs">Darba laiks: P–S 10:00–19:00</span> · Raudas iela 12, Rīga</div>
+  </div>
+  <div class="tyrebox" aria-hidden="true"><svg id="tyre" viewBox="0 0 600 600"></svg></div>
+</div></section>
+
+<section class="band sec" id="pakalpojumi"><div class="wrap">
+  <h2 data-t="s1">Pakalpojumi</h2>
+  <p class="lead" data-t="s1p">Viss, kas vajadzīgs Jūsu riteņiem, vienā vietā.</p>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<section class="band sec prices" id="cenas"><div class="wrap pgrid">
+  <div>
+    <h2 data-t="s2">Cenas pēc riepu izmēra</h2>
+    <div class="stamp" data-t="soon">Cenas drīzumā</div>
+    <div class="scroll"><table><thead><tr><th data-t="th1">Izmērs</th><th data-t="th2">Riepu maiņa (4 gab.)</th><th data-t="th3">Balansēšana</th></tr></thead><tbody id="ptab"></tbody></table></div>
+  </div>
+  <div class="storage">
+    <h3 data-t="st">Riepu glabāšana</h3>
+    <p data-t="stp">Uzglabājam Jūsu sezonas riepas, lai tās nav jāglabā mājās vai garāžā.</p>
+    <p data-t="stc">Glabāšanas cena un nosacījumi drīzumā. Zvaniet, lai uzzinātu vairāk.</p>
+  </div>
+</div></section>
+
+<section class="band sec"><div class="wrap">
+  <h2 data-t="s3">Mūsu darbs</h2>
+  <p class="lead" data-t="s3p">Šeit būs servisa un paveikto darbu fotogrāfijas.</p>
+  <div class="photos" id="photos"></div>
+</div></section>
+
+<section class="band sec" id="pieraksts" style="background:var(--blue2)"><div class="wrap two">
+  <div>
+    <h2 data-t="s4">Piesakieties</h2>
+    <p class="lead" data-t="s4p">Izvēlieties pakalpojumu un ērtu laiku. Mēs sazināsimies, lai apstiprinātu pierakstu. Vai vienkārši zvaniet.</p>
+    <div class="btns"><a class="btn main" href="tel:+37126959666"><small data-t="call">Zvanīt</small><b>26 959 666</b></a></div>
+  </div>
+  <form id="f" novalidate>
+    <div class="row2"><label><span data-t="fn">Vārds</span><input id="name" autocomplete="name"></label><label><span data-t="fp">Tālrunis</span><input id="phone" type="tel" autocomplete="tel"></label></div>
+    <div class="row2"><label><span data-t="fs">Pakalpojums</span><select id="svcsel"></select></label><label><span data-t="fd">Datums</span><input id="date" type="date"></label></div>
+    <label><span data-t="fc">Auto un riepu izmērs (nav obligāti)</span><input id="car" placeholder="205/55 R16"></label>
+    <button class="submit" data-t="fb">Pieteikties</button>
+    <p class="note" data-t="fnote">Parauga forma: pieteikums netiek nosūtīts.</p>
+    <div class="ok" id="ok" hidden data-t="fok">Paldies! Šī ir parauga forma, tāpēc pieteikums netika nosūtīts.</div>
+  </form>
+</div></section>
+
+<section class="band sec contact" id="kontakti"><div class="wrap two">
+  <div>
+    <h2 data-t="s5">Kontakti</h2>
+    <dl>
+      <dt data-t="ca">Adrese</dt><dd>Raudas iela 12, Rīga</dd>
+      <dt data-t="cp">Tālrunis</dt><dd>26 959 666, 20 333 359</dd>
+      <dt>E-pasts</dt><dd>vvriepas@gmail.com</dd>
+      <dt data-t="ch">Darba laiks</dt><dd class="hours" data-t="chv">P–S 10:00–19:00</dd>
+    </dl>
+  </div>
+  <a class="mapcard" href="https://www.google.com/maps/search/?api=1&query=Raudas+iela+12,+R%C4%ABga">
+    <svg viewBox="0 0 400 200" role="img" aria-label="Karte"><rect width="400" height="200" fill="#dfe7f2"/><path d="M0 140 C120 120 220 170 400 120" stroke="#9fc1e8" stroke-width="26" fill="none"/><path d="M60 0 L140 200 M0 70 L400 60 M260 0 L300 200" stroke="#fff" stroke-width="10"/><circle cx="200" cy="64" r="16" fill="#ff6b1a"/><circle cx="200" cy="64" r="6" fill="#fff"/></svg>
+    <span data-t="map">Atvērt Google Maps →</span>
+  </a>
+</div></section>
+
+<footer class="band" style="padding-block:24px"><div class="wrap"><span>VV Riepas · Raudas iela 12, Rīga</span><span>26 959 666 · vvriepas@gmail.com</span><span class="credit" data-t="credit">Mājaslapas paraugu izveidoja Georgijs Parigins, cleanwx2.0@gmail.com. Kopēt vai izmantot bez autora atļaujas aizliegts.</span></div></footer>
+<div class="wm" aria-hidden="true"></div>
+
+<script>
+{
+const T={
+ lv:{},
+ ru:{demo:"Образец сайта VV Riepas. Страница не опубликована.",n1:"Услуги",n2:"Цены",n3:"Запись",n4:"Контакты",h1:"Шиномонтаж в Пардаугаве",hp:"Монтаж и балансировка шин, ремонт и покраска дисков, хранение шин. Улица Рауда 12, Рига.",call:"Позвонить",hrs:"Время работы: Пн–Сб 10:00–19:00",s1:"Услуги",s1p:"Всё для ваших колёс в одном месте.",s2:"Цены по размеру шин",soon:"Цены скоро",th1:"Размер",th2:"Смена шин (4 шт.)",th3:"Балансировка",st:"Хранение шин",stp:"Храним ваши сезонные шины, чтобы их не нужно было держать дома или в гараже.",stc:"Цена и условия хранения скоро. Позвоните, чтобы узнать больше.",s3:"Наша работа",s3p:"Здесь будут фотографии сервиса и выполненных работ.",s4:"Записаться",s4p:"Выберите услугу и удобное время. Мы свяжемся с вами, чтобы подтвердить запись. Или просто позвоните.",fn:"Имя",fp:"Телефон",fs:"Услуга",fd:"Дата",fc:"Авто и размер шин (необязательно)",fb:"Записаться",fnote:"Образец формы: заявка не отправляется.",fok:"Спасибо! Это образец формы, поэтому заявка не была отправлена.",s5:"Контакты",ca:"Адрес",cp:"Телефон",ch:"Время работы",chv:"Пн–Сб 10:00–19:00",map:"Открыть в Google Maps →",credit:"Образец сайта создал Georgijs Parigins, cleanwx2.0@gmail.com. Копировать или использовать без разрешения автора запрещено.",photo:"Здесь будет ваше фото",soonCell:"скоро"}
+};
+const S=[
+ {lv:["Riepas un diski","Jaunu riepu un disku piedāvājums."],ru:["Шины и диски","Продажа новых шин и дисков."],i:"tyre"},
+ {lv:["Montāža un balansēšana","Riepu maiņa un riteņu balansēšana."],ru:["Монтаж и балансировка","Смена шин и балансировка колёс."],i:"bal"},
+ {lv:["Disku remonts","Vieglmetāla un tērauda disku taisnošana hidrauliski bez sildīšanas, metināšana ar argonu."],ru:["Ремонт дисков","Правка литых и стальных дисков гидравликой без нагрева, аргонная сварка."],i:"fix"},
+ {lv:["Disku krāsošana","Disku krāsošana, lai riteņi atkal izskatītos kā jauni."],ru:["Покраска дисков","Покраска дисков, чтобы колёса снова выглядели как новые."],i:"paint"},
+ {lv:["Riepu glabāšana","Sezonas riepu uzglabāšana."],ru:["Хранение шин","Хранение сезонных шин."],i:"box"}
+];
+const IC={
+ tyre:'<circle cx="22" cy="22" r="19" fill="var(--ink)"/><circle cx="22" cy="22" r="9" fill="var(--acc)"/>',
+ bal:'<path d="M6 30h32M22 8v22" stroke="var(--ink)" stroke-width="4"/><circle cx="22" cy="12" r="7" fill="var(--acc)"/><rect x="10" y="30" width="24" height="7" fill="var(--ink)"/>',
+ fix:'<path d="M10 34 30 14" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/><circle cx="32" cy="12" r="7" fill="none" stroke="var(--acc)" stroke-width="4"/>',
+ paint:'<rect x="8" y="8" width="22" height="12" rx="3" fill="var(--acc)"/><path d="M30 14h5v10H20v12" stroke="var(--ink)" stroke-width="4" fill="none"/>',
+ box:'<rect x="7" y="12" width="30" height="24" rx="3" fill="var(--ink)"/><rect x="7" y="8" width="30" height="8" fill="var(--acc)"/>'
+};
+const sizes=["R13","R14","R15","R16","R17","R18","R19","R20"];
+let L="lv";
+const lvText={};
+document.querySelectorAll("[data-t]").forEach(e=>lvText[e.dataset.t]=e.textContent);
+function render(){
+ document.documentElement.lang=L;
+ document.querySelectorAll("[data-t]").forEach(e=>{const v=L==="lv"?lvText[e.dataset.t]:T.ru[e.dataset.t];if(v)e.textContent=v});
+ document.getElementById("svc").innerHTML=S.map(s=>`<article><svg viewBox="0 0 44 44">${IC[s.i]}</svg><h3>${s[L][0]}</h3><p>${s[L][1]}</p></article>`).join("");
+ const soon=L==="lv"?"drīzumā":T.ru.soonCell;
+ document.getElementById("ptab").innerHTML=sizes.map(z=>`<tr><td><b>${z}</b></td><td class="soon">${soon}</td><td class="soon">${soon}</td></tr>`).join("");
+ const ph=L==="lv"?"Šeit būs Jūsu foto":T.ru.photo;
+ document.getElementById("photos").innerHTML=[1,2,3].map(()=>`<div class="ph">${ph}</div>`).join("");
+ document.getElementById("svcsel").innerHTML=S.map(s=>`<option>${s[L][0]}</option>`).join("");
+ document.getElementById("lv").setAttribute("aria-pressed",L==="lv");
+ document.getElementById("ru").setAttribute("aria-pressed",L==="ru");
+}
+function setL(x){L=x;try{localStorage.setItem("vvl",x)}catch(e){}render()}
+document.getElementById("lv").onclick=()=>setL("lv");
+document.getElementById("ru").onclick=()=>setL("ru");
+try{const s=localStorage.getItem("vvl");if(s==="ru")L="ru"}catch(e){}
+render();
+document.getElementById("f").addEventListener("submit",e=>{e.preventDefault();document.getElementById("ok").hidden=false});
+const d=new Date();d.setDate(d.getDate()+1);
+document.getElementById("date").value=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+let t='<defs><radialGradient id="rim" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#8a939c"/></radialGradient><path id="arc" d="M300 300 m-232 0 a232 232 0 1 1 464 0 a232 232 0 1 1 -464 0"/></defs>';
+t+='<ellipse cx="300" cy="590" rx="250" ry="14" fill="#000" opacity=".25"/>';
+t+='<g class="spin"><circle cx="300" cy="300" r="290" fill="var(--tyre)"/>';
+for(let i=0;i<48;i++){const a=i*7.5;t+=`<rect x="292" y="10" width="18" height="34" rx="3" fill="var(--tread)" transform="rotate(${a} 300 300)"/><rect x="296" y="46" width="10" height="12" rx="2" fill="#0e1012" transform="rotate(${a+3.75} 300 300)"/>`}
+t+='<circle cx="300" cy="300" r="250" fill="#1c1f23"/>';
+t+='<text font-family="Barlow Condensed" font-weight="800" font-size="30" fill="#e9ecef" letter-spacing="3"><textPath href="#arc">VV RIEPAS · RAUDAS IELA 12 · RĪGA · 205/55 R16 91H · VV RIEPAS · M+S ·</textPath></text>';
+t+='<circle cx="300" cy="300" r="190" fill="#2b2f34"/><circle cx="300" cy="300" r="176" fill="url(#rim)"/><circle cx="300" cy="300" r="150" fill="#3b4148"/>';
+for(let i=0;i<5;i++){t+=`<path d="M285 300 L278 160 Q300 148 322 160 L315 300Z" fill="url(#rim)" transform="rotate(${i*72} 300 300)"/>`}
+for(let i=0;i<5;i++){const a=(i*72+36)*Math.PI/180;t+=`<circle cx="${300+40*Math.sin(a)}" cy="${300-40*Math.cos(a)}" r="7" fill="#2b2f34"/>`}
+t+='<circle cx="300" cy="300" r="56" fill="url(#rim)" stroke="#6c757d" stroke-width="3"/><circle cx="300" cy="300" r="22" fill="#ff6b1a"/></g>';
+document.getElementById("tyre").innerHTML=t;
+document.addEventListener("contextmenu",e=>{if(!e.target.closest("input,textarea,select"))e.preventDefault()});
+document.addEventListener("dragstart",e=>e.preventDefault());
+document.addEventListener("keydown",e=>{const k=e.key.toLowerCase();if((e.ctrlKey||e.metaKey)&&(k==="s"||k==="u"))e.preventDefault()});
+const h=location.hostname;
+if(h&&!/(github\.io|claude|localhost|127\.0\.0\.1)/.test(h)){const d=document.createElement("div");d.className="lock";d.textContent="Šis ir Georgija Parigina mājaslapas paraugs (cleanwx2.0@gmail.com). Izmantot bez atļaujas aizliegts. / Это образец сайта Georgijs Parigins. Использование без разрешения запрещено.";document.body.appendChild(d)}
+}
+</script>
+</body>
+</html>
